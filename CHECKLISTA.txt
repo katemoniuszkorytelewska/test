@@ -1,0 +1,4 @@
+Python 3.14.2
+True
+/workspaces/test/.venv
+9.2.0
